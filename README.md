@@ -84,7 +84,7 @@ Artistic concept, interaction design, the research framework and prototype devel
 
 ## Related
 
-[AINPC CHI](https://github.com/Shawn200212/AINPC-CHI)
+[AINPC CHI](https://github.com/Shawn200212/AINPC-CHI) · [AIWG](https://github.com/Shawn200212/AI-World-Generator)
 
 [Disclosure](DISCLOSURE.md) · [Media inventory](docs/public-media.json) · [Rights and credits](RIGHTS_AND_CREDITS.md)
 

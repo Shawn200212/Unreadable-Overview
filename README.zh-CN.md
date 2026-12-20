@@ -84,7 +84,7 @@
 
 ## 相关页面
 
-[AINPC CHI](https://github.com/Shawn200212/AINPC-CHI)
+[AINPC CHI](https://github.com/Shawn200212/AINPC-CHI) · [AIWG](https://github.com/Shawn200212/AI-World-Generator)
 
 [公开范围](DISCLOSURE.md) · [素材清单](docs/public-media.json) · [权利与署名](RIGHTS_AND_CREDITS.md)
 
